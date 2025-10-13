@@ -1,0 +1,100 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="8008ED9C-1C3D-88B4-9421-188E25BC65B7" name="Konsumen">
+<createdBy>ASUS</createdBy>
+<createdTime>2025-10-13 12:29:08 UTC</createdTime>
+<ownerDesignName>ERD refri</ownerDesignName>
+<engineerTo>
+<item key="E9AAC2AA-B58B-F9F0-F0FE-30B975B9140C" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="id_konsum" id="028986B6-0C8F-A021-FCBE-34237DEAE801">
+<createdBy>ASUS</createdBy>
+<createdTime>2025-10-13 12:35:28 UTC</createdTime>
+<ownerDesignName>ERD refri</ownerDesignName>
+<engineerTo>
+<item key="E9AAC2AA-B58B-F9F0-F0FE-30B975B9140C" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT025</logicalDatatype>
+<dataTypeSize>1</dataTypeSize>
+<ownDataTypeParameters>1,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="nama" id="9F1FBF45-5BC0-13A9-CBF8-6385AA50C9CB">
+<createdBy>ASUS</createdBy>
+<createdTime>2025-10-13 12:38:19 UTC</createdTime>
+<ownerDesignName>ERD refri</ownerDesignName>
+<engineerTo>
+<item key="E9AAC2AA-B58B-F9F0-F0FE-30B975B9140C" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>35</dataTypeSize>
+<ownDataTypeParameters>35,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="alamat" id="4C08C370-86D9-E504-9BCE-A8A1E13C3440">
+<createdBy>ASUS</createdBy>
+<createdTime>2025-10-13 12:46:48 UTC</createdTime>
+<ownerDesignName>ERD refri</ownerDesignName>
+<engineerTo>
+<item key="E9AAC2AA-B58B-F9F0-F0FE-30B975B9140C" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>50</dataTypeSize>
+<ownDataTypeParameters>50,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="no_kontak" id="B81DB20B-D5B5-467F-B63D-172F3513B35B">
+<createdBy>ASUS</createdBy>
+<createdTime>2025-10-13 12:47:11 UTC</createdTime>
+<ownerDesignName>ERD refri</ownerDesignName>
+<engineerTo>
+<item key="E9AAC2AA-B58B-F9F0-F0FE-30B975B9140C" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="Id_refri" id="A0057AB5-9888-9654-1A97-093ED64562E7">
+<createdBy>ASUS</createdBy>
+<createdTime>2025-10-13 12:53:46 UTC</createdTime>
+<generatorID>06D31642-5283-E846-D9F5-E74E8722F711</generatorID>
+<ownerDesignName>ERD refri</ownerDesignName>
+<engineerTo>
+<item key="E9AAC2AA-B58B-F9F0-F0FE-30B975B9140C" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<referedAttribute>30193976-6586-5196-B5B1-405FBCF3251A</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT025</logicalDatatype>
+<dataTypeSize>2</dataTypeSize>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="93A7A374-DE8F-CE98-24A8-C1967C086A69" name="Konsumen PK">
+<createdBy>ASUS</createdBy>
+<createdTime>2025-10-13 12:38:14 UTC</createdTime>
+<ownerDesignName>ERD refri</ownerDesignName>
+<engineerTo>
+<item key="E9AAC2AA-B58B-F9F0-F0FE-30B975B9140C" value="true"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>028986B6-0C8F-A021-FCBE-34237DEAE801</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>

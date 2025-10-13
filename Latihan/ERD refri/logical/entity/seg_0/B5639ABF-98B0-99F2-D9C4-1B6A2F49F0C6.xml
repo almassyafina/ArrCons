@@ -1,0 +1,59 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="B5639ABF-98B0-99F2-D9C4-1B6A2F49F0C6" name="MERK">
+<createdBy>ASUS</createdBy>
+<createdTime>2025-10-13 13:00:39 UTC</createdTime>
+<ownerDesignName>ERD refri</ownerDesignName>
+<engineerTo>
+<item key="E9AAC2AA-B58B-F9F0-F0FE-30B975B9140C" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="id_merk" id="86A0C899-351C-74E4-E529-AF87B259D6A0">
+<createdBy>ASUS</createdBy>
+<createdTime>2025-10-13 13:00:49 UTC</createdTime>
+<ownerDesignName>ERD refri</ownerDesignName>
+<engineerTo>
+<item key="E9AAC2AA-B58B-F9F0-F0FE-30B975B9140C" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT025</logicalDatatype>
+<dataTypeSize>1</dataTypeSize>
+<ownDataTypeParameters>1,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="nama_merk" id="73464616-A900-4AEF-3F67-584CBC9783B2">
+<createdBy>ASUS</createdBy>
+<createdTime>2025-10-13 13:01:13 UTC</createdTime>
+<ownerDesignName>ERD refri</ownerDesignName>
+<engineerTo>
+<item key="E9AAC2AA-B58B-F9F0-F0FE-30B975B9140C" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>15</dataTypeSize>
+<ownDataTypeParameters>15,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="FAAE4EFE-6B99-54D1-651E-739BB133C699" name="MERK PK">
+<createdBy>ASUS</createdBy>
+<createdTime>2025-10-13 13:01:54 UTC</createdTime>
+<ownerDesignName>ERD refri</ownerDesignName>
+<engineerTo>
+<item key="E9AAC2AA-B58B-F9F0-F0FE-30B975B9140C" value="true"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>86A0C899-351C-74E4-E529-AF87B259D6A0</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>

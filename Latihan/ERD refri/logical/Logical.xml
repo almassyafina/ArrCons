@@ -1,0 +1,7 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<LogicalDesign class="oracle.dbtools.crest.model.design.logical.LogicalDesign" name="Logical" id="D35C6F93-B70D-266B-14B9-B7A73F2FBED5" mainViewID="DB046FC2-E944-F515-E774-E0E556FD8EE5">
+<createdBy>ASUS</createdBy>
+<createdTime>2025-10-13 10:47:36 UTC</createdTime>
+<ownerDesignName>ERD refri</ownerDesignName>
+<shouldBeOpen>false</shouldBeOpen>
+</LogicalDesign>

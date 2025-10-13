@@ -1,0 +1,7 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<BusinessInfoDesign class="oracle.dbtools.crest.model.businessinfo.BusinessInfoDesign" name="Business Information" id="D8D9F748-D28B-9C9F-8304-3BB8809908EC">
+<createdBy>ASUS</createdBy>
+<createdTime>2025-10-13 10:47:36 UTC</createdTime>
+<ownerDesignName>ERD refri</ownerDesignName>
+<shouldBeOpen>false</shouldBeOpen>
+</BusinessInfoDesign>

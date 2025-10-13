@@ -1,0 +1,110 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="71E43FD0-9531-8D34-ABEA-D3CA4227753C" name="REFRIGERATOR">
+<createdBy>ASUS</createdBy>
+<createdTime>2025-10-13 10:53:22 UTC</createdTime>
+<ownerDesignName>ERD refri</ownerDesignName>
+<engineerTo>
+<item key="E9AAC2AA-B58B-F9F0-F0FE-30B975B9140C" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="Id_refri" id="30193976-6586-5196-B5B1-405FBCF3251A">
+<createdBy>ASUS</createdBy>
+<createdTime>2025-10-13 10:53:40 UTC</createdTime>
+<ownerDesignName>ERD refri</ownerDesignName>
+<engineerTo>
+<item key="E9AAC2AA-B58B-F9F0-F0FE-30B975B9140C" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT025</logicalDatatype>
+<dataTypeSize>2</dataTypeSize>
+<ownDataTypeParameters>2,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="model" id="F3CBBE1D-7174-DA04-5729-BBCD88AB116B">
+<createdBy>ASUS</createdBy>
+<createdTime>2025-10-13 10:55:26 UTC</createdTime>
+<ownerDesignName>ERD refri</ownerDesignName>
+<engineerTo>
+<item key="E9AAC2AA-B58B-F9F0-F0FE-30B975B9140C" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>20</dataTypeSize>
+<ownDataTypeParameters>20,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="kapasitas" id="EAA90028-5D5B-63F4-66EA-5EDF01039A25">
+<createdBy>ASUS</createdBy>
+<createdTime>2025-10-13 10:55:50 UTC</createdTime>
+<ownerDesignName>ERD refri</ownerDesignName>
+<engineerTo>
+<item key="E9AAC2AA-B58B-F9F0-F0FE-30B975B9140C" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="harga" id="971903F8-F57A-00F7-3B05-43F2DA8003D2">
+<createdBy>ASUS</createdBy>
+<createdTime>2025-10-13 10:57:27 UTC</createdTime>
+<ownerDesignName>ERD refri</ownerDesignName>
+<engineerTo>
+<item key="E9AAC2AA-B58B-F9F0-F0FE-30B975B9140C" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="tanggal_beli" id="1EBCD4E1-E821-9DB6-6989-7F92AAD81EF0">
+<createdBy>ASUS</createdBy>
+<createdTime>2025-10-13 10:57:50 UTC</createdTime>
+<ownerDesignName>ERD refri</ownerDesignName>
+<engineerTo>
+<item key="E9AAC2AA-B58B-F9F0-F0FE-30B975B9140C" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="id_merk" id="6DD5B352-9A18-7951-BCDB-81EE003370E0">
+<createdBy>ASUS</createdBy>
+<createdTime>2025-10-13 14:14:38 UTC</createdTime>
+<generatorID>CB7AC1EC-D498-A36D-72D0-3182D41687FD</generatorID>
+<ownerDesignName>ERD refri</ownerDesignName>
+<engineerTo>
+<item key="E9AAC2AA-B58B-F9F0-F0FE-30B975B9140C" value="true"/>
+</engineerTo>
+<referedAttribute>86A0C899-351C-74E4-E529-AF87B259D6A0</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT025</logicalDatatype>
+<dataTypeSize>1</dataTypeSize>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="78AACF5B-6578-FF70-0699-3E043AD7A2CC" name="REFRIGERATOR PK">
+<createdBy>ASUS</createdBy>
+<createdTime>2025-10-13 10:54:56 UTC</createdTime>
+<ownerDesignName>ERD refri</ownerDesignName>
+<engineerTo>
+<item key="E9AAC2AA-B58B-F9F0-F0FE-30B975B9140C" value="true"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>30193976-6586-5196-B5B1-405FBCF3251A</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>

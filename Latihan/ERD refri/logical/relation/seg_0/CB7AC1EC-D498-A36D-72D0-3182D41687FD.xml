@@ -1,0 +1,19 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Relation class="oracle.dbtools.crest.model.design.logical.Relation" name="Relation_2" directorySegmentName="seg_0" id="CB7AC1EC-D498-A36D-72D0-3182D41687FD">
+<createdBy>ASUS</createdBy>
+<createdTime>2025-10-13 14:14:38 UTC</createdTime>
+<ownerDesignName>ERD refri</ownerDesignName>
+<engineerTo>
+<item key="E9AAC2AA-B58B-F9F0-F0FE-30B975B9140C" value="true"/>
+</engineerTo>
+<sourcePk>FAAE4EFE-6B99-54D1-651E-739BB133C699</sourcePk>
+<identifying>false</identifying>
+<optionalSource>true</optionalSource>
+<optionalTarget>false</optionalTarget>
+<sourceCardinality>1</sourceCardinality>
+<sourceEntity>B5639ABF-98B0-99F2-D9C4-1B6A2F49F0C6</sourceEntity>
+<targetCardinalityString>*</targetCardinalityString>
+<targetEntity>71E43FD0-9531-8D34-ABEA-D3CA4227753C</targetEntity>
+<transferable>true</transferable>
+<deleteRule>NO ACTION</deleteRule>
+</Relation>
